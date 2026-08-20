@@ -1,0 +1,16 @@
+# Go
+/bin/
+*.exe
+*.test
+*.out
+
+# env / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# transcripts written by scripts/sendtest.sh and scripts/tarpit-experiment.sh
+# — contain real IPs, hostnames, and SMTP session data
+/sendtest-*/
+/tarpit-*/
